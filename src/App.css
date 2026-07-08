@@ -1,0 +1,162 @@
+.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
+
+  &:hover {
+    border-color: var(--accent-border);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.ticks {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 20px auto;
+}
+
+/* Creates three decorative dots/ticks */
+.ticks::before,
+.ticks::after,
+.ticks {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #ccc; /* Change color here */
+}
+
+/* The spacer section provides the breathing room */
+#spacer {
+  height: 60px; /* Adjust height for more or less space */
+  width: 100%;
+}
+
+#about-me {
+  display: flex;
+  flex-direction: column;   /* Stacks the header row on top, description below */
+  align-items: center;      /* Centers both blocks perfectly down the middle */
+  width: 100%;
+  max-width: 800px;         /* Prevents the layout from getting too wide */
+  margin: 0 auto;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: row;      /* FORCES horizontal alignment */
+  justify-content: center;  /* Centers the pair within the row container */
+  align-items: center;      /* Vertically aligns text center with image center */
+  gap: 30px;                /* Creates a clean gap between text and photo */
+  width: auto;              /* Lets the container hug the contents tightly */
+  margin-bottom: 24px;
+  margin-top: 24px;
+}
+
+.Description {
+  background-color: #ffffff;
+}
+
+.Description p {
+  text-align: left;
+  font-family: "Courier New", Courier, monospace; 
+  font-weight: 900;
+  padding-block-end: 5px;
+  padding-left: 10px;
+  color:rgb(0, 0, 0);
+}
+
+.identity-text h1 {
+  text-align: center;
+  font-family: "Courier New", Courier, monospace; 
+  font-weight: 900;
+  padding-block-end: 5px;
+  padding-left: 10px;
+  color: rgb(0, 0, 0);
+}
+
+.identity-text p {
+  text-align: center;
+  font-family: "Courier New", Courier, monospace; 
+  font-weight: 900;
+  padding-block-end: 5px;
+  padding-left: 10px;
+  color: rgb(0, 0, 0);
+}
+
+.profile-pic {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-pic img {
+  display: block;
+  width: 150px;
+  height: 150px; /* Now keeps a perfect square aspect ratio safely */
+  object-fit: cover;
+  padding-left: 8px;
+  padding-top: 8px;
+  border-radius: 50%;
+}
+
+.profile-pic p {
+  text-align: center;
+  font-family: "Courier New", Courier, monospace; 
+  font-weight: 900;
+  padding-block-end: 5px;
+  padding-left: 10px;
+  color:rgb(0, 0, 0);
+  margin-top: 8px;           /* Gives the caption a tiny bit of breathing room */
+}
+/* Center the social section on the page */
+#socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Arrange links horizontally and add spacing */
+.social-links {
+  display: flex;
+  gap: 25px; /* Spacing between multiple icons */
+  align-items: center;
+}
+
+/* Style the anchor tags and add a smooth hover effect */
+.social-links a {
+  display: inline-block;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* Scale up slightly and fade when hovered */
+.social-links a:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+/* Control the sizing of the Instagram icon */
+.social-links img {
+  width: 40px;  /* Adjust size as needed */
+  height: 40px; /* Adjust size as needed */
+  object-fit: contain; /* Prevents stretching */
+  background-color: transparent;
+}
+
+.app-shell {
+  min-height: calc(100vh - 1.5rem);
+  background-color: #eaf3f8;
+  border: 2px solid #000;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
