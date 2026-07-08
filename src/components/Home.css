@@ -175,3 +175,55 @@
     background-color: transparent;
   }
   
+  @media (max-width: 750px) {
+    #about-me {
+      padding: 2rem 1rem 1rem;
+    }
+  
+    .profile-card {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+  
+      width: min(90vw, 500px);
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+  
+    .profile-pic img {
+      max-width: 220px;
+      width: 70vw;
+      height: auto;
+    }
+  
+    .identity-text h1 {
+      font-size: 2rem;
+    }
+  
+    .identity-text p {
+      font-size: 0.95rem;
+    }
+  
+    .Description {
+      width: auto;
+      margin: 1.5rem 1rem;
+      padding: 1.25rem;
+      border-radius: 14px;
+    }
+  
+    .Description p {
+      font-size: 0.95rem;
+      line-height: 1.55;
+      padding-left: 0;
+    }
+  
+    .social-links {
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+  
+    .social-links img {
+      width: 38px;
+      height: 38px;
+    }
+  }

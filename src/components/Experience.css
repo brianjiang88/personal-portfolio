@@ -151,3 +151,62 @@
     box-shadow: 0 0 0 2px rgba(143, 220, 134, 0.25);
     transform: translateY(-2px);
   }
+
+  @media (max-width: 750px) {
+    .experience-page {
+      padding: 3.5rem 1.25rem;
+    }
+  
+    .experience-container {
+      max-width: 100%;
+    }
+  
+    .experience-title {
+      font-size: 2.3rem;
+      margin-bottom: 2rem;
+    }
+  
+    .experience-block {
+      padding: 1.5rem;
+      border-radius: 14px;
+    }
+  
+    .experience-heading {
+      font-size: 1.45rem;
+    }
+  
+    .experience-list li {
+      grid-template-columns: 1fr;
+      gap: 0.3rem;
+      padding: 1rem;
+      border-radius: 10px;
+    }
+  
+    .experience-term {
+      color: #555;
+      font-size: 0.95rem;
+    }
+  
+    .experience-course {
+      font-size: 0.95rem;
+    }
+  
+    .resume-section {
+      margin-top: 3rem;
+    }
+  
+    .resume-preview-card {
+      padding: 1rem;
+      border-radius: 14px;
+    }
+  
+    .resume-preview {
+      height: 500px;
+      border-radius: 10px;
+    }
+  
+    .resume-link {
+      padding: 0.75rem 1.1rem;
+      font-size: 0.95rem;
+    }
+  }

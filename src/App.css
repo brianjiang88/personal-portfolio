@@ -160,3 +160,33 @@
   overflow: hidden;
 }
 
+@media (max-width: 750px) {
+  #root {
+    padding: 0.5rem;
+  }
+
+  .app-shell {
+    min-height: calc(100vh - 1rem);
+    border-radius: 16px;
+  }
+
+  .navbar {
+    padding: 0.85rem 1rem;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+    gap: 1rem;
+  }
+
+  .navbar-logo {
+    font-size: 1rem;
+  }
+
+  .navbar-links {
+    gap: 1rem;
+  }
+
+  .navbar-links a {
+    font-size: 0.9rem;
+  }
+}
+
