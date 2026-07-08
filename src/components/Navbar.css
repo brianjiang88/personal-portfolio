@@ -45,4 +45,25 @@
 .navbar-logo:hover {
     color: #a6e29d; /* Accent color on hover */
 }
+
+@media (max-width: 750px) {
+    .navbar {
+        padding: 0.85rem 1rem;
+        border-top-left-radius: 14px;
+        border-top-right-radius: 14px;
+        gap: 1rem;
+      }
+    
+      .navbar-logo {
+        font-size: 1rem;
+      }
+    
+      .navbar-links {
+        gap: 1rem;
+      }
+    
+      .navbar-links a {
+        font-size: 0.9rem;
+      }
+}
   

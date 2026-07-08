@@ -177,7 +177,8 @@
   
   @media (max-width: 750px) {
     #about-me {
-      padding: 2rem 1rem 1rem;
+      padding-top: 2rem; 
+      justify-content: center;
     }
   
     .profile-card {
@@ -187,13 +188,14 @@
   
       width: min(90vw, 500px);
       margin: 0 auto;
-      padding: 1.5rem;
+      /* padding: 1.5rem; */
     }
   
     .profile-pic img {
-      max-width: 220px;
-      width: 70vw;
-      height: auto;
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      align-items: center;
     }
   
     .identity-text h1 {
