@@ -11,6 +11,11 @@ function Experience() {
 
           <ul className="experience-list">
             <li>
+              <span className="term">Fall 2026</span>
+              <span className="course">CS 331: Algorithms and Complexity</span>
+            </li>
+            
+            <li>
               <span className="term">Spring 2026</span>
               <span className="course">CS 331: Algorithms and Complexity</span>
             </li>

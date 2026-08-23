@@ -37,7 +37,7 @@ function Home() {
             <p>
                 Outside of CS, I am passionate about taekwondo, working out, 
                 cooking, playing piano, and listening to mandopop (listen to my recent favorite 
-                song <a href="https://open.spotify.com/album/10nb20EI7ffUQHbh7ydVpD?si=yO3P6HGbSyGo_zLWUhzNlw" target="_blank">here!</a>).
+                song <a href="https://open.spotify.com/track/629FqLOdjtsXh5b45FTk43?si=0d61a84310c04378" target="_blank">here!</a>).
             </p>
 
             <p>
